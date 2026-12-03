@@ -8,3 +8,6 @@ Paso 5: git Branch RamaB
 Paso 6: git checkout RamaA
 Paso 7: touch dirección.txt
 Paso 8: git add ., git commit -m "Paso 08"
+Paso 9: git checkout RamaB
+Paso 10: touch dirección.txt
+Paso 11: git add ., git commit "Paso 11"
