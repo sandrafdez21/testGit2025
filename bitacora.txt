@@ -15,3 +15,11 @@ Paso 12: git checkout master
 Paso 13: git merge RamaA. Fusión Fast-Forward
 Paso 14: git merge RamaB. Fusión Recursiva, existen conflictos en ambos documentos, solucionar manualmente.
 Paso 15: git add bitácora.txt, git commit -m "Paso 15"
+Paso 16: git Branch RamaC
+Paso 17: git checkout RamaC
+Paso 18: Editar dirección
+Paso 19: git Branch RamaD, git push origin RamaD, git stash, git checkout RamaD
+Paso 20: touch calificación.txt
+Paso 21: git add calificación.txt, git commit -m "Paso 21"
+Paso 22: git checkout RamaC
+Paso 23: git stash apply, git add bitácora.txt dirección.txt, git commit -m "Paso 23"
