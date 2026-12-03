@@ -3,3 +3,8 @@ Fernández Pellón, Sandra
 Paso 1: git clone https...
 Paso 2: touch bitácora.txt
 Paso 3: git add bitácora.txt, git commit -m "Paso 03"
+Paso 4: git Branch RamaA
+Paso 5: git Branch RamaB
+Paso 6: git checkout RamaA
+Paso 7: touch dirección.txt
+Paso 8: git add ., git commit -m "Paso 08"
